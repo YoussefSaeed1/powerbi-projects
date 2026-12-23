@@ -11,7 +11,7 @@
 ## Key findings
 
 - **$1.92M** in sales and **$224.1K** profit (11.6% margin) from 1,365 orders, January to June 2015.
-- The South region sold **$357K** but **lost $14.4K**. Its discounts match the other regions, so the loss comes from technology, mostly telephones.
+- The South region sold **$357K** but **lost $14.4K**. One telephone order lost $16.5K; without it the region just breaks even.
 - Lines discounted **9% or more** run at a **−5.0%** margin, against 16.2% when the discount is 2% or less.
 
 ## About the report
@@ -48,7 +48,7 @@ My 2024 E-Commerce report as a documented Power BI project, built on the trainin
 
 ### Headline figures
 - Sales **$1.92M**, profit **$224.1K**, margin **11.6%**, 1,365 orders from 1,130 customers.
-- South sold $357K but lost $14.4K; its discounts match the other regions, the loss comes from technology.
+- South sold $357K but lost $14.4K; one telephone order lost $16.5K, and without it the region just breaks even.
 - Lines discounted 9% or more run at a -5.0% margin.
 
 ### How the data is handled
