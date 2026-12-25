@@ -2,7 +2,7 @@
 
 > **Decision:** Revenue is up 21.8% but stockouts are rising: which products need higher reorder points?
 
-`Operations` · Oct 2026 · `Power BI` · `DAX` · `Data modeling` · `Power Query` · `RLS`
+`Operations` · Aug 2026 · `Power BI` · `DAX` · `Data modeling` · `Power Query` · `RLS`
 
 ![Inventory Management](images/inventory.jpg)
 
