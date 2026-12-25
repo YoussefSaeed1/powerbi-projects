@@ -2,7 +2,7 @@
 
 > **Decision:** Which suppliers and plants should we fix first to cut delays and off-contract buying?
 
-`Operations` · Jun 2025 · `Power BI` · `DAX` · `Governance` · `RLS`
+`Operations` · Aug 2026 · `Power BI` · `DAX` · `Governance` · `RLS`
 
 ![Procure-to-Pay Performance](images/p2p.jpg)
 
