@@ -114,7 +114,7 @@ All single direction, many-to-one from fact to dimension.
 
 ### Governance
 - **Row-level security:** `Plant Manager` role filters `Dim_Plant` to the signed-in user's plant (`USERPRINCIPALNAME()`); `Procurement Leadership` reads everything. Test it in Power BI Desktop with *Modeling → View as*.
-- **Single source of truth:** every KPI is a measure with a description, grouped in display folders (see `Measure_Catalogue.md`). Visuals use measures only (implicit measures are disabled).
+- **Single source of truth:** every KPI is a measure (26 of the 92 have a description), grouped in display folders (see `Measure_Catalogue.md`). Visuals use measures only (implicit measures are disabled).
 - **Data quality:** nine rules run on every refresh (duplicates, orphan keys, impossible dates, freshness) and are shown on the Data Quality page.
 - **Parameterised source:** one parameter, `DataFilePath`, points at the Excel file. No hard-coded paths in the queries.
 - **Targets as measures:** targets live in the `Targets` folder, so they are changed in one place.

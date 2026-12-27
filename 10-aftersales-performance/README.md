@@ -6,7 +6,7 @@
 
 ![Aftersales Performance](images/aftersales.jpg)
 
-> **Sample data.** A fictional multi-brand car distributor in Egypt (Nilestar Auto Group): 13 branches, 45 reps, 23,392 customers and 155,980 invoice lines, 2023 to 2024, in EGP. Generated with a fixed seed (`gen_data.py`) and included in this folder so the project opens and refreshes.
+> **Sample data.** A fictional multi-brand car distributor in Egypt (Nilestar Auto Group): 13 branches, 41 reps, 23,392 customers and 155,980 invoice lines, 2023 to 2024, in EGP. Generated with a fixed seed (`gen_data.py`) and included in this folder so the project opens and refreshes.
 
 ## Key findings
 
@@ -14,7 +14,8 @@
 - Labour is 12% of sales and **30%** of gross profit. Gross profit reached 82% of target and the gross margin fell 2.0 pts to 26.5%.
 - Owners come back while the car is under warranty (**79%** the next year) and leave when it ends (**41%**). 2,259 owners of 3 to 5-year-old cars did not return in 2024; they spent EGP 37.2M the year before.
 - Upper Egypt has a **16%** service penetration against about 31% elsewhere. Sohag, Minya and Qena have 3,348 of our cars and no branch, and Assiut, the only branch there, sells **105%** of its technician hours.
-- Operating profit fell **27.7%** to EGP 23.7M: discounts rose to 8.8% of gross sales, overheads ran 5.6% over budget, and EGP 4.6M of receivables is more than 90 days late, mostly from insurers and government.
+- Operating profit fell **27.7%** to EGP 23.7M: overheads grew by EGP 28.9M and ran 5.6% over budget, while gross profit grew by EGP 19.8M as discounts rose to 8.8% of gross sales.
+- EGP 4.6M of receivables is more than 90 days late, mostly from insurers and government. This affects cash, not operating profit.
 
 ## About the report
 
@@ -123,5 +124,5 @@ All single direction, many-to-one from fact to dimension.
 
 ### Security roles
 
-- **Branch Manager**: Each branch manager sees only their branch's sales, targets, overheads and receivables. Rule: `Dim_Branch`: `Dim_Branch[BranchManagerEmail] = USERPRINCIPALNAME ()`
+- **Branch Manager**: Each branch manager sees only their branch's sales, branch targets, overheads and receivables. Rep names and rep targets are not filtered by this role. Rule: `Dim_Branch`: `Dim_Branch[BranchManagerEmail] = USERPRINCIPALNAME ()`
 - **Leadership**: Full read access. Rule: no filter (full read)

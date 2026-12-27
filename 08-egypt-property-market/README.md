@@ -12,7 +12,7 @@
 
 - Alexandria villas are the most expensive at **EGP 5.25M** on average; Alexandria apartments are the cheapest per m² (**EGP 10.2K**).
 - For EGP 2 million, an apartment in Alexandria gives **27%** more space than one in Cairo.
-- Every Cairo district costs more per m² than any district in Giza or Alexandria.
+- For apartments, every Cairo district costs more per m² than any district in Giza or Alexandria.
 
 ## About the report
 

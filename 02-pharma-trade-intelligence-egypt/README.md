@@ -10,7 +10,7 @@
 
 ## Key findings
 
-- Imports in January to September 2025 were **$50.5M**, down **16.5%** on the same months of 2024.
+- Imports in January to September 2025 were **$50.5M**, down **16.5%** on the same months of 2024. Part of this is probably late reporting: some countries have no rows for the last months, and January to July alone is down 1.3%.
 - **Belgium (43%)** and **Switzerland (26%)** supply most of it; concentration (HHI) is **2,686**, highly concentrated.
 
 ## About the report
