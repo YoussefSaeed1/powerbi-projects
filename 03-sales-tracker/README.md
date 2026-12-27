@@ -6,7 +6,7 @@
 
 ![Sales Tracker](images/sales-tracker.jpg)
 
-> **Sample data.** Generated data with the same headline figures as the company report, included in this folder so the project opens and refreshes.
+> **Sample data.** Training data, not real company sales, included in this folder so the project opens and refreshes.
 
 ## Key findings
 
